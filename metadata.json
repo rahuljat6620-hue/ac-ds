@@ -1,0 +1,6 @@
+{
+  "name": "APNA INDIA",
+  "description": "Playable 3D Rajasthan village open-world life and pickup truck delivery simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
